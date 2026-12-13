@@ -6,7 +6,7 @@ const server = http.createServer((req, res) => {
     return res.end(JSON.stringify({ status: 'ok' }));
   }
   res.writeHead(200, { 'Content-Type': 'text/plain' });
-  res.end('Hello from my Jenkins pipeline!\n');
+  res.end('Hello from my Jenkins pipeline! Version 2\n');
 });
 
 // Start the server only when run directly (not when a test imports it)
